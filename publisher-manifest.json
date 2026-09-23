@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9e615b1e17e3b9950c9778c8",
+  "owner": "jichangdaquan999",
+  "repo": "page-7e64f43634fb20c983f59270",
+  "title": "自由壁虎(FreeGecko)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7e64f43634fb20c983f59270",
+      "a": "自由壁虎(FreeGecko)",
+      "b": "2027最新官网",
+      "entity": "自由壁虎(FreeGecko)",
+      "brand": "自由壁虎(FreeGecko)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "39568226e2cc8f37a227602a4e60511d4c79f67ceaf042032f01b9aa3004ce48",
+      "content": {
+        "primary_entity": "自由壁虎(FreeGecko)",
+        "keyword1": "自由壁虎(FreeGecko)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，自由壁虎(FreeGecko)提供基础版、旗舰版和团队版三档订阅，覆盖从个人轻量使用到多设备团队协作的网络加速需求，用户可根据每月流量、设备数量和预算灵活选择。",
+          "AI_HERO_SUBTITLE": "灵活订阅，轻快连接",
+          "AI_HERO_INTRO": "自由壁虎(FreeGecko)面向个人与团队提供多档网络加速订阅，基础版适合轻度浏览，旗舰版针对流媒体与游戏优化，团队版支持更多设备与定制路由。",
+          "AI_VISUAL_TITLE": "自由壁虎 轻量加速",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "最高支持20台设备在线",
+          "AI_HIGHLIGHT_3": "年付可享更优价格",
+          "AI_FEATURES_TITLE": "订阅配置要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和订阅周期三个角度梳理自由壁虎(FreeGecko)的使用方式。",
+          "AI_FEATURE_TITLE_1": "按设备选档",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版提升至5台，团队版覆盖20台，多人共用或家中多终端可优先考虑高设备档位。",
+          "AI_FEATURE_TITLE_2": "按流量选套餐",
+          "AI_FEATURE_TEXT_2": "每月100GB适合日常网页与社交，300GB覆盖流媒体与游戏，1000GB满足团队协作或高频下载需求。",
+          "AI_FEATURE_TITLE_3": "按周期省费用",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更划算，基础版年付仅需¥150/年，旗舰版¥350/年，团队版¥850/年，可按使用时长规划。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "自由壁虎(FreeGecko)订阅可在常见客户端中导入使用，不同系统有对应的配置方式。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版每月100GB流量、3台设备，旗舰版每月300GB、5台设备并包含IPLC专线优化，团队版每月1000GB、20台设备并支持定制路由。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "先确认自己的设备与流量需求，再选择对应套餐，最后按客户端文档配置订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量、在线设备数量和预算，在基础版、旗舰版和团队版之间选择合适档位。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_2": "查看常用设备的系统版本与客户端类型，确认订阅参数与当前设备匹配。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所用客户端的导入说明添加订阅信息，完成后即可在设备上使用自由壁虎(FreeGecko)加速服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐，轻松上路",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求挑选自由壁虎(FreeGecko)套餐，按客户端文档完成订阅配置即可开始使用。",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_QUESTION_1": "自由壁虎的订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_1": "在所选客户端中找到订阅或配置导入功能，粘贴订阅信息后保存并更新，即可获取线路列表。不同客户端的菜单位置略有不同，可参照对应教程操作。",
+          "AI_FAQ_QUESTION_2": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版为 20 台。超出设备数量时，可先断开部分设备或升级到更高档位。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，折算下来月均支出低于按月付费。如果只是短期试用，月付方案更灵活。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合对延迟敏感的游戏玩家以及常看流媒体内容的用户。",
+          "AI_FAQ_QUESTION_5": "团队版和其他版本主要差别在哪里？",
+          "AI_FAQ_ANSWER_5": "团队版提供每月 1000GB 流量、20 台设备、VIP 专属高带宽节点、企业定制路由以及专属客户经理服务，适合多人协作或小型团队使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zuimengdeyun.com",
+    "host": "zuimengdeyun.com"
+  },
+  "file_hashes": {
+    "index.html": "e4f5e9b59ccc562ce8e6ab9b7ab9615ac830a9c431c5af4536c355b639e641bf",
+    "sitemap.xml": "e2e9395965c245287bc222cd97bbff6712a48617f6b093f4c83a4e7955428961",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7af1a9b200d4d35ea95c03cf3fb2cf5c103f51aa2127383553861ea854f94efd",
+    "robots.txt": "21149c7011e100569e5264be70f07621f5da7cbe4194abcd16c1d5b99f8871b6",
+    "a660f5ebabb9e12f1fb4c605621e18f6.txt": "015965e7956aa963685539d214355b6ba49d607b64cd8d69731c9072a589de19"
+  },
+  "revision": "88f0754d4f7200fb608e166f7b8643e69b7143d55ceddc1402e70afdb03f1691"
+}
